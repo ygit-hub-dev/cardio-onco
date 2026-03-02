@@ -1,0 +1,38 @@
+{
+  "classes": [
+    {
+      "id": "ANTHRACYCLINES",
+      "name": "Anthracyclines",
+      "agents": [
+        "Doxorubicin",
+        "Epirubicin"
+      ],
+      "surveillance": {
+        "baseline": [
+          "ECG",
+          "Echo (LVEF + GLS)",
+          "Troponin/BNP"
+        ],
+        "on_therapy": "Assess per-cycle if high risk; otherwise periodically.",
+        "post_therapy": "Echo and biomarkers per ESC timing windows."
+      }
+    },
+    {
+      "id": "HER2",
+      "name": "HER2-targeted therapy",
+      "agents": [
+        "Trastuzumab",
+        "Pertuzumab"
+      ],
+      "surveillance": {
+        "baseline": [
+          "ECG",
+          "Echo (LVEF + GLS)",
+          "Troponin/BNP"
+        ],
+        "on_therapy": "Echo each 3 months or per risk.",
+        "post_therapy": "Echo and biomarkers at completion and follow-up."
+      }
+    }
+  ]
+}

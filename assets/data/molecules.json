@@ -1,0 +1,429 @@
+[
+  {
+    "name": "Doxorubicine",
+    "synonyms": ["Adriamycine", "Adriamycin", "Doxorubicin"],
+    "class": "Anthracyclines"
+  },
+  {
+    "name": "Epirubicine",
+    "synonyms": ["Epirubicin"],
+    "class": "Anthracyclines"
+  },
+  {
+    "name": "Idarubicine",
+    "synonyms": ["Idarubicin"],
+    "class": "Anthracyclines"
+  },
+  {
+    "name": "Daunorubicine",
+    "synonyms": ["Daunorubicin"],
+    "class": "Anthracyclines"
+  },
+
+  {
+    "name": "Trastuzumab",
+    "synonyms": ["Herceptin", "Trazimera", "Kanjinti", "Trastuzumab"],
+    "class": "HER2-i"
+  },
+  {
+    "name": "Pertuzumab",
+    "synonyms": ["Perjeta", "Pertuzumab"],
+    "class": "HER2-i"
+  },
+  {
+    "name": "Lapatinib",
+    "synonyms": ["Tyverb", "Tykerb", "Lapatinib"],
+    "class": "HER2-i"
+  },
+  {
+    "name": "Trastuzumab emtansine",
+    "synonyms": ["T-DM1", "Kadcyla", "Ado-trastuzumab emtansine"],
+    "class": "HER2-i"
+  },
+
+  {
+    "name": "Aflibercept",
+    "synonyms": ["Zaltrap", "Aflibercept"],
+    "class": "VEGF-i"
+  },
+  {
+    "name": "Bevacizumab",
+    "synonyms": ["Avastin", "Bevacizumab"],
+    "class": "VEGF-i"
+  },
+  {
+    "name": "Ramucirumab",
+    "synonyms": ["Cyramza", "Ramucirumab"],
+    "class": "VEGF-i"
+  },
+  {
+    "name": "Axitinib",
+    "synonyms": ["Inlyta", "Axitinib"],
+    "class": "VEGF-i"
+  },
+  {
+    "name": "Cabozantinib",
+    "synonyms": ["Cabometyx", "Cometriq", "Cabozantinib"],
+    "class": "VEGF-i"
+  },
+  {
+    "name": "Lenvatinib",
+    "synonyms": ["Lenvima", "Kisplyx", "Lenvatinib"],
+    "class": "VEGF-i"
+  },
+  {
+    "name": "Pazopanib",
+    "synonyms": ["Votrient", "Pazopanib"],
+    "class": "VEGF-i"
+  },
+  {
+    "name": "Regorafenib",
+    "synonyms": ["Stivarga", "Regorafenib"],
+    "class": "VEGF-i"
+  },
+  {
+    "name": "Sorafenib",
+    "synonyms": ["Nexavar", "Sorafenib"],
+    "class": "VEGF-i"
+  },
+  {
+    "name": "Sunitinib",
+    "synonyms": ["Sutent", "Sunitinib"],
+    "class": "VEGF-i"
+  },
+  {
+    "name": "Vandetanib",
+    "synonyms": ["Caprelsa", "Vandetanib"],
+    "class": "VEGF-i"
+  },
+
+  {
+    "name": "Imatinib",
+    "synonyms": ["Glivec", "Gleevec", "Imatinib"],
+    "class": "BCR-ABL"
+  },
+  {
+    "name": "Dasatinib",
+    "synonyms": ["Sprycel", "Dasatinib"],
+    "class": "BCR-ABL"
+  },
+  {
+    "name": "Nilotinib",
+    "synonyms": ["Tasigna", "Nilotinib"],
+    "class": "BCR-ABL"
+  },
+  {
+    "name": "Bosutinib",
+    "synonyms": ["Bosulif", "Bosutinib"],
+    "class": "BCR-ABL"
+  },
+  {
+    "name": "Ponatinib",
+    "synonyms": ["Iclusig", "Ponatinib"],
+    "class": "BCR-ABL"
+  },
+
+  {
+    "name": "Ibrutinib",
+    "synonyms": ["Imbruvica", "Ibrutinib"],
+    "class": "BTK-i"
+  },
+  {
+    "name": "Acalabrutinib",
+    "synonyms": ["Calquence", "Acalabrutinib"],
+    "class": "BTK-i"
+  },
+  {
+    "name": "Zanubrutinib",
+    "synonyms": ["Brukinsa", "Zanubrutinib"],
+    "class": "BTK-i"
+  },
+
+  {
+    "name": "Palbociclib",
+    "synonyms": ["Ibrance", "Palbociclib"],
+    "class": "CDK 4/6-i"
+  },
+  {
+    "name": "Ribociclib",
+    "synonyms": ["Kisqali", "Ribociclib"],
+    "class": "CDK 4/6-i"
+  },
+  {
+    "name": "Abemaciclib",
+    "synonyms": ["Verzenios", "Verzenio", "Abemaciclib"],
+    "class": "CDK 4/6-i"
+  },
+
+  {
+    "name": "5-Fluorouracile",
+    "synonyms": ["5-FU", "5FU", "Fluorouracile", "Fluorouracil"],
+    "class": "Fluoropyrimidines"
+  },
+  {
+    "name": "Capécitabine",
+    "synonyms": ["Capecitabine", "Xeloda", "Capécitabine"],
+    "class": "Fluoropyrimidines"
+  },
+
+  {
+    "name": "Cisplatine",
+    "synonyms": ["Cisplatin", "Cisplatine"],
+    "class": "Cisplatin"
+  },
+
+  {
+    "name": "Cyclophosphamide",
+    "synonyms": ["Endoxan", "Cyclophosphamide"],
+    "class": "Cyclophosphamide"
+  },
+
+  {
+    "name": "Osimertinib",
+    "synonyms": ["Tagrisso", "Osimertinib"],
+    "class": "ALK/EGFR-i"
+  },
+  {
+    "name": "Erlotinib",
+    "synonyms": ["Tarceva", "Erlotinib"],
+    "class": "ALK/EGFR-i"
+  },
+  {
+    "name": "Gefitinib",
+    "synonyms": ["Iressa", "Gefitinib"],
+    "class": "ALK/EGFR-i"
+  },
+  {
+    "name": "Afatinib",
+    "synonyms": ["Giotrif", "Afatinib"],
+    "class": "ALK/EGFR-i"
+  },
+  {
+    "name": "Crizotinib",
+    "synonyms": ["Xalkori", "Crizotinib"],
+    "class": "ALK/EGFR-i"
+  },
+  {
+    "name": "Alectinib",
+    "synonyms": ["Alecensa", "Alectinib"],
+    "class": "ALK/EGFR-i"
+  },
+  {
+    "name": "Brigatinib",
+    "synonyms": ["Alunbrig", "Brigatinib"],
+    "class": "ALK/EGFR-i"
+  },
+  {
+    "name": "Ceritinib",
+    "synonyms": ["Zykadia", "Ceritinib"],
+    "class": "ALK/EGFR-i"
+  },
+  {
+    "name": "Lorlatinib",
+    "synonyms": ["Lorviqua", "Lorbrena", "Lorlatinib"],
+    "class": "ALK/EGFR-i"
+  },
+
+  {
+    "name": "Nivolumab",
+    "synonyms": ["Opdivo", "Nivolumab"],
+    "class": "Immune checkpoint-i"
+  },
+  {
+    "name": "Pembrolizumab",
+    "synonyms": ["Keytruda", "Pembrolizumab"],
+    "class": "Immune checkpoint-i"
+  },
+  {
+    "name": "Atezolizumab",
+    "synonyms": ["Tecentriq", "Atezolizumab"],
+    "class": "Immune checkpoint-i"
+  },
+  {
+    "name": "Durvalumab",
+    "synonyms": ["Imfinzi", "Durvalumab"],
+    "class": "Immune checkpoint-i"
+  },
+  {
+    "name": "Ipilimumab",
+    "synonyms": ["Yervoy", "Ipilimumab"],
+    "class": "Immune checkpoint-i"
+  },
+
+  {
+    "name": "Leuproréline",
+    "synonyms": ["Leuprorelin", "Enantone", "Leuproréline"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Goséréline",
+    "synonyms": ["Goserelin", "Zoladex", "Goséréline"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Degarelix",
+    "synonyms": ["Firmagon", "Degarelix"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Enzalutamide",
+    "synonyms": ["Xtandi", "Enzalutamide"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Abiratérone",
+    "synonyms": ["Abiraterone", "Zytiga", "Abiratérone"],
+    "class": "Androgen deprivation therapy"
+  },
+
+  {
+    "name": "Histrelin",
+    "synonyms": ["Histrelin"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Triptorelin",
+    "synonyms": ["Triptorelin", "Decapeptyl"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Relugolix",
+    "synonyms": ["Relugolix", "Orgovyx"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Bicalutamide",
+    "synonyms": ["Bicalutamide", "Casodex"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Flutamide",
+    "synonyms": ["Flutamide", "Eulexin"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Nilutamide",
+    "synonyms": ["Nilutamide", "Anandron"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Apalutamide",
+    "synonyms": ["Apalutamide", "Erleada"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Darolutamide",
+    "synonyms": ["Darolutamide", "Nubeqa"],
+    "class": "Androgen deprivation therapy"
+  },
+  {
+    "name": "Tamoxifène",
+    "synonyms": ["Tamoxifen", "Nolvadex", "Tamoxifène"],
+    "class": "Breast cancer endocrine therapy"
+  },
+  {
+    "name": "Letrozole",
+    "synonyms": ["Femara", "Letrozole"],
+    "class": "Breast cancer endocrine therapy"
+  },
+  {
+    "name": "Anastrozole",
+    "synonyms": ["Arimidex", "Anastrozole"],
+    "class": "Breast cancer endocrine therapy"
+  },
+  {
+    "name": "Exemestane",
+    "synonyms": ["Aromasine", "Exemestane"],
+    "class": "Breast cancer endocrine therapy"
+  },
+
+  {
+    "name": "Bortezomib",
+    "synonyms": ["Velcade", "Bortezomib"],
+    "class": "Proteasom-i"
+  },
+  {
+    "name": "Carfilzomib",
+    "synonyms": ["Kyprolis", "Carfilzomib"],
+    "class": "Proteasom-i"
+  },
+  {
+    "name": "Ixazomib",
+    "synonyms": ["Ninlaro", "Ixazomib"],
+    "class": "Proteasom-i"
+  },
+
+  {
+    "name": "Elotuzumab",
+    "synonyms": ["Empliciti", "Elotuzumab"],
+    "class": "Proteasom-i"
+  },
+  {
+    "name": "Daratumumab",
+    "synonyms": ["Darzalex", "Darzalex Faspro", "Daratumumab", "DARA"],
+    "class": "Proteasom-i"
+  },
+  {
+    "name": "Isatuximab",
+    "synonyms": ["Sarclisa", "Isatuximab", "Isa"],
+    "class": "Proteasom-i"
+  },
+  {
+    "name": "Lenalidomide",
+    "synonyms": ["Revlimid", "Lenalidomide", "LEN"],
+    "class": "Proteasom-i"
+  },
+  {
+    "name": "Pomalidomide",
+    "synonyms": ["Imnovid", "Pomalyst", "Pomalidomide", "POM"],
+    "class": "Proteasom-i"
+  },
+  {
+    "name": "Thalidomide",
+    "synonyms": ["Thalidomide Celgene", "Thalidomide", "THAL"],
+    "class": "Proteasom-i"
+  },
+
+  {
+    "name": "Midostaurine",
+    "synonyms": ["Rydapt", "Midostaurine"],
+    "class": "FLT3-i"
+  },
+  {
+    "name": "Gilteritinib",
+    "synonyms": ["Xospata", "Gilteritinib"],
+    "class": "FLT3-i"
+  },
+
+  {
+    "name": "Dabrafenib",
+    "synonyms": ["Tafinlar", "Dabrafenib"],
+    "class": "RAF-MEK-i"
+  },
+  {
+    "name": "Vemurafenib",
+    "synonyms": ["Zelboraf", "Vemurafenib"],
+    "class": "RAF-MEK-i"
+  },
+  {
+    "name": "Trametinib",
+    "synonyms": ["Mekinist", "Trametinib"],
+    "class": "RAF-MEK-i"
+  },
+  {
+    "name": "Cobimetinib",
+    "synonyms": ["Cotellic", "Cobimetinib"],
+    "class": "RAF-MEK-i"
+  },
+
+  {
+    "name": "Paclitaxel",
+    "synonyms": ["Taxol", "Paclitaxel"],
+    "class": "Taxane"
+  },
+  {
+    "name": "Docétaxel",
+    "synonyms": ["Docetaxel", "Taxotere", "Docétaxel"],
+    "class": "Taxane"
+  }
+]

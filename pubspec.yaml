@@ -1,0 +1,34 @@
+name: cardio_onco_5
+description: Cardio-Onco ESC MVP
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^14.6.2
+  google_fonts: ^6.2.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/guidelines/therapies.json
+    - assets/data/molecules.json
+    - assets/images/bcrabl/
+    - assets/images/anthracyclines/
+    - assets/images/her2/
+    - assets/images/vegfi/
+    - assets/images/alk_egfr/
+    - assets/images/androgen/
+    - assets/images/btki/
+    - assets/images/breast_hormone/
+    - assets/images/cdk46/
+    - assets/images/5fu/
+    - assets/images/ici/
+    - assets/images/mm/
+    - assets/images/rafmek/
